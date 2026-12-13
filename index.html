@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Griffin DesRoches</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
   <style>
     * {
       margin: 0;
@@ -14,7 +17,7 @@
     body {
       background: #ffffff;
       color: #000000;
-      font-family: "SF Pro Text", "SF Pro Display", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      font-family: "DM Sans", system-ui, sans-serif;
       line-height: 1.6;
     }
 
@@ -29,9 +32,9 @@
     }
 
     h1 {
-      font-family: "SF Pro Text", "SF Pro Display", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      font-family: "DM Sans", system-ui, sans-serif;
       font-size: 28px;
-      font-weight: 700;
+      font-weight: 400;
       margin-bottom: 24px;
     }
 
@@ -42,7 +45,7 @@
 
     .photo-box {
       display: inline-block;
-      width: 140px;
+      width: 96px;
       margin: 12px 0 8px;
       text-decoration: none;
       color: inherit;
@@ -58,8 +61,8 @@
     .photo-box-stage {
       position: relative;
       display: block;
-      width: 88px;
-      height: 128px;
+      width: 60px;
+      height: 90px;
       margin: 0 auto;
     }
 
@@ -67,9 +70,9 @@
       position: absolute;
       left: 0;
       top: 0;
-      width: 88px;
+      width: 60px;
       background: linear-gradient(180deg, #fbf9f5 0%, #f3efe8 100%);
-      padding: 5px 5px 18px;
+      padding: 4px 4px 12px;
       border-radius: 3px;
       box-shadow:
         0 1px 2px rgba(60, 40, 20, 0.22),
@@ -89,7 +92,7 @@
 
     .photo-box-frame:nth-child(1) {
       z-index: 1;
-      transform: rotate(-8deg) translate(-10px, 4px);
+      transform: rotate(-8deg) translate(-8px, 3px);
     }
 
     .photo-box-frame:nth-child(2) {
@@ -99,39 +102,27 @@
 
     .photo-box-frame:nth-child(3) {
       z-index: 3;
-      transform: rotate(7deg) translate(10px, 2px);
+      transform: rotate(7deg) translate(8px, 2px);
     }
 
     .photo-box:hover .photo-box-frame:nth-child(1),
     .photo-box:focus-visible .photo-box-frame:nth-child(1) {
-      transform: rotate(-14deg) translate(-18px, 2px);
+      transform: rotate(-14deg) translate(-14px, 2px);
     }
 
     .photo-box:hover .photo-box-frame:nth-child(2),
     .photo-box:focus-visible .photo-box-frame:nth-child(2) {
-      transform: rotate(0deg) translateY(-4px);
+      transform: rotate(0deg) translateY(-3px);
     }
 
     .photo-box:hover .photo-box-frame:nth-child(3),
     .photo-box:focus-visible .photo-box-frame:nth-child(3) {
-      transform: rotate(12deg) translate(18px, 0);
-    }
-
-    .photo-box-title {
-      display: block;
-      margin-top: 28px;
-      font-size: 14px;
-      font-weight: 600;
-      color: #000000;
-      text-align: center;
-      line-height: 1.2;
-      position: relative;
-      z-index: 4;
+      transform: rotate(12deg) translate(14px, 0);
     }
 
     .photo-box-subtitle {
       display: block;
-      margin-top: 2px;
+      margin-top: 18px;
       font-size: 11px;
       color: #666666;
       text-align: center;
@@ -170,7 +161,7 @@
 <body>
   <main>
     <h1>Griffin DesRoches</h1>
-    <p>I'm a Math, Statistics, and CS student at UMass and an incoming SWE at RTX. My past experience includes SWE roles at Fisheye Software and elsewhere, as well as developing statistical software for causal inference. I'm highly interested in Bayesian statistics, statistical inference, and financial mathematics.</p>
+    <p>I'm a Math, Statistics, and CS student at UMass and an incoming SWE at RTX. I'm highly interested in Bayesian statistics, statistical inference, and financial mathematics. I would like to eventually do something in politics, my resume is at the bottom of the page.</p>
     <p>Connect with me on <a href="https://github.com/Griffinxaxa">github</a>, <a href="https://x.com/GriffinDesr">x</a>, <a href="https://www.linkedin.com/in/griffindesroches/">linkedin</a>, or at desrochesgriffin at gmail dot com!</p>
     <p>Please feel free to message me about anything, I love making new pen pals!</p>
     <a class="photo-box" href="gallery/" aria-label="Photos">
@@ -185,7 +176,6 @@
           <img src="images/photo-of-me.jpg" alt="Griffin DesRoches at Dave's Hot Chicken in Hadley, MA" width="120" height="120">
         </span>
       </span>
-      <span class="photo-box-title">写真箱</span>
       <span class="photo-box-subtitle">Photos :)</span>
     </a>
     <p class="easter-egg">If you're REALLY interested in what I do, you can see my <a href="resume/">resume</a> here.</p>
