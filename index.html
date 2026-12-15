@@ -6,7 +6,7 @@
   <title>Griffin DesRoches</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400&display=swap" rel="stylesheet">
   <style>
     * {
       margin: 0;
@@ -18,167 +18,22 @@
       background: #ffffff;
       color: #000000;
       font-family: "DM Sans", system-ui, sans-serif;
-      line-height: 1.6;
-    }
-
-    main {
-      max-width: 650px;
-      min-height: 100vh;
-      margin: 0;
-      padding: 48px 0 48px 48px;
-      text-align: left;
-      display: flex;
-      flex-direction: column;
     }
 
     h1 {
-      font-family: "DM Sans", system-ui, sans-serif;
       font-size: 28px;
       font-weight: 400;
-      margin-bottom: 24px;
-    }
-
-    p {
-      font-size: 16px;
-      margin-bottom: 16px;
-    }
-
-    .photo-box {
-      display: inline-block;
-      width: 96px;
-      margin: 12px 0 8px;
-      text-decoration: none;
-      color: inherit;
-      outline: none;
-    }
-
-    .photo-box:focus-visible .photo-box-stage {
-      outline: 2px solid #8b2942;
-      outline-offset: 4px;
-      border-radius: 4px;
-    }
-
-    .photo-box-stage {
-      position: relative;
-      display: block;
-      width: 60px;
-      height: 90px;
-      margin: 0 auto;
-    }
-
-    .photo-box-frame {
-      position: absolute;
-      left: 0;
-      top: 0;
-      width: 60px;
-      background: linear-gradient(180deg, #fbf9f5 0%, #f3efe8 100%);
-      padding: 4px 4px 12px;
-      border-radius: 3px;
-      box-shadow:
-        0 1px 2px rgba(60, 40, 20, 0.22),
-        0 8px 16px -6px rgba(60, 40, 20, 0.28);
-      transition: transform 200ms ease;
-      transform-origin: 50% 90%;
-    }
-
-    .photo-box-frame img {
-      display: block;
-      width: 100%;
-      aspect-ratio: 1;
-      object-fit: cover;
-      border-radius: 2px;
-      background: #e8e4dc;
-    }
-
-    .photo-box-frame:nth-child(1) {
-      z-index: 1;
-      transform: rotate(-8deg) translate(-8px, 3px);
-    }
-
-    .photo-box-frame:nth-child(2) {
-      z-index: 2;
-      transform: rotate(1deg);
-    }
-
-    .photo-box-frame:nth-child(3) {
-      z-index: 3;
-      transform: rotate(7deg) translate(8px, 2px);
-    }
-
-    .photo-box:hover .photo-box-frame:nth-child(1),
-    .photo-box:focus-visible .photo-box-frame:nth-child(1) {
-      transform: rotate(-14deg) translate(-14px, 2px);
-    }
-
-    .photo-box:hover .photo-box-frame:nth-child(2),
-    .photo-box:focus-visible .photo-box-frame:nth-child(2) {
-      transform: rotate(0deg) translateY(-3px);
-    }
-
-    .photo-box:hover .photo-box-frame:nth-child(3),
-    .photo-box:focus-visible .photo-box-frame:nth-child(3) {
-      transform: rotate(12deg) translate(14px, 0);
-    }
-
-    .photo-box-subtitle {
-      display: block;
-      margin-top: 18px;
-      font-size: 11px;
-      color: #666666;
-      text-align: center;
-      line-height: 1.2;
-      position: relative;
-      z-index: 4;
-    }
-
-    .easter-egg {
-      margin-top: auto;
-      padding-top: 48px;
-      margin-bottom: 0;
-      font-size: 13px;
-      color: #666666;
-    }
-
-    .easter-egg a {
-      color: #666666;
-      text-decoration-color: #8b2942;
-    }
-
-    a {
-      color: #000000;
-      text-decoration: underline;
-      text-decoration-color: #8b2942;
-      text-underline-offset: 2px;
+      padding: 48px 0 0 48px;
     }
 
     @media (max-width: 600px) {
-      main {
-        padding: 40px 24px 48px 40px;
+      h1 {
+        padding: 40px 0 0 40px;
       }
     }
   </style>
 </head>
 <body>
-  <main>
-    <h1>Griffin DesRoches</h1>
-    <p>I'm a Math, Statistics, and CS student at UMass. I'm highly interested in Bayesian statistics, statistical inference, and financial mathematics. I would like to eventually do something in politics, my resume is at the bottom of the page.</p>
-    <p>Connect with me on <a href="https://github.com/Griffinxaxa">github</a>, <a href="https://x.com/GriffinDesr">x</a>, <a href="https://www.linkedin.com/in/griffindesroches/">linkedin</a>, or at desrochesgriffin at gmail dot com!</p>
-    <p>Please feel free to message me about anything, I love making new pen pals!</p>
-    <a class="photo-box" href="gallery/" aria-label="Photos">
-      <span class="photo-box-stage">
-        <span class="photo-box-frame">
-          <img src="images/photo-dog.jpg" alt="Griffin DesRoches with Hurman Nasser's dog" width="120" height="120">
-        </span>
-        <span class="photo-box-frame">
-          <img src="images/photo-sad.jpg" alt="Griffin DesRoches covering his face" width="120" height="120">
-        </span>
-        <span class="photo-box-frame">
-          <img src="images/photo-of-me.jpg" alt="Griffin DesRoches at Dave's Hot Chicken in Hadley, MA" width="120" height="120">
-        </span>
-      </span>
-      <span class="photo-box-subtitle">Photos :)</span>
-    </a>
-    <p class="easter-egg">If you're REALLY interested in what I do, you can see my <a href="resume/">resume</a> here.</p>
-  </main>
+  <h1>Griffin DesRoches</h1>
 </body>
 </html>
